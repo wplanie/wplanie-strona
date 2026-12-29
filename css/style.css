@@ -126,7 +126,7 @@
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Poppins", "Segoe UI", Arial, sans-serif;
 
-  --container-width: 1160px;
+  --container-width: 1080px;
 }
 
 /* ---------- Reset ---------- */
@@ -1435,5 +1435,99 @@ section {
 @media (max-width: 700px) {
   .faq h2 {
     font-size: 1.6rem;
+  }
+}
+
+/* ---------- Desktop layout: one centred column instead of edge-to-edge blocks ---------- */
+@media (min-width: 901px) {
+  .hero,
+  .split,
+  .biznes,
+  .contact-page {
+    width: min(calc(var(--container-width) - 48px), calc(100% - 48px));
+    margin-inline: auto;
+  }
+
+  .hero {
+    margin-top: 24px;
+    min-height: 440px;
+  }
+
+  .hero .img-photo {
+    min-height: 440px;
+  }
+
+  .split {
+    margin-top: 24px;
+  }
+
+  .split-panel {
+    padding: 52px 48px;
+  }
+
+  .split-panel h1,
+  .split-panel h2 {
+    font-size: 2rem;
+  }
+
+  .split-panel .btn {
+    align-self: flex-start;
+  }
+
+  .how-we-work-section,
+  .stages,
+  .benefits,
+  .package,
+  .faq,
+  .contact-cta {
+    padding-block: 68px;
+  }
+
+  .biznes-text {
+    padding: 52px 48px;
+  }
+
+  .biznes-text .btn {
+    align-self: flex-start;
+  }
+
+  .biznes .img-placeholder-wrap {
+    align-self: stretch;
+  }
+
+  .biznes .img-photo {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    aspect-ratio: auto;
+    position: absolute;
+    inset: 0;
+  }
+
+  .page-hero {
+    padding: 72px 0 56px;
+  }
+
+  .contact-page {
+    margin-top: 40px;
+    margin-bottom: 68px;
+    padding-top: 0;
+  }
+
+  .contact-info,
+  .contact-page-form {
+    padding: 44px 40px;
+  }
+
+  .contact-page .img-placeholder-wrap {
+    align-self: stretch;
+  }
+
+  .contact-page .img-photo {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    max-height: none;
+    aspect-ratio: auto;
   }
 }
