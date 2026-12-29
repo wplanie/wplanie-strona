@@ -463,6 +463,10 @@ section {
   padding: 22px 46px;
 }
 
+.hero-cta {
+  margin-top: 32px;
+}
+
 /* ---------- Intro / split section ---------- */
 .split {
   display: grid;
@@ -725,7 +729,7 @@ section {
   margin: 0 auto 50px;
 }
 
-.contact-cta > p + .btn {
+.contact-cta > .container > p + .btn {
   margin-top: 26px;
 }
 

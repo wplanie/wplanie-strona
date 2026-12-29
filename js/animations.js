@@ -61,7 +61,8 @@
               y: 12,
               duration: 0.4,
               stagger: 0.06,
-              ease: "power1.out"
+              ease: "power1.out",
+              clearProps: "transform,translate,rotate,scale,opacity"
             });
           },
           once: true
