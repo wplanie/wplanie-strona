@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
         })
         .catch(() => {
           if (note) {
-            note.textContent = "Coś poszło nie tak. Spróbuj ponownie albo napisz na agencjawplanie@gmail.com.";
+            note.textContent = "Coś poszło nie tak. Spróbuj ponownie albo napisz na wplanie@wplanie.pl.";
             note.classList.add("form-note-error");
           }
         })
