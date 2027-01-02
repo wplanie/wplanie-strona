@@ -1536,14 +1536,7 @@ section {
   }
 }
 
-/* ---------- Przycisk "Zadzwoń" (telefony) i dopisek pod CTA ---------- */
-.hero-note {
-  margin-top: 14px;
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-}
-
+/* ---------- Przycisk "Zadzwoń" (telefony, pojawia się po przewinięciu) ---------- */
 .call-fab {
   display: none;
 }
@@ -1558,6 +1551,7 @@ section {
     align-items: center;
     gap: 8px;
     padding: 12px 18px;
+    border: 1.5px solid var(--white);
     border-radius: 999px;
     background: var(--navy);
     color: var(--white);
@@ -1565,5 +1559,15 @@ section {
     letter-spacing: 0.1em;
     text-transform: uppercase;
     box-shadow: 0 8px 20px rgba(32, 29, 120, 0.3);
+    opacity: 0;
+    transform: translateY(16px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .call-fab.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
   }
 }
