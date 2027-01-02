@@ -1535,3 +1535,35 @@ section {
     aspect-ratio: auto;
   }
 }
+
+/* ---------- Przycisk "Zadzwoń" (telefony) i dopisek pod CTA ---------- */
+.hero-note {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+.call-fab {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .call-fab {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 999;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    box-shadow: 0 8px 20px rgba(32, 29, 120, 0.3);
+  }
+}
