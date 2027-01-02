@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // Przycisk "Zadzwoń" pokazuje się dopiero po przewinięciu pierwszego ekranu
-(function () {
+document.addEventListener("DOMContentLoaded", () => {
   const callBtn = document.querySelector(".call-fab");
   if (!callBtn) return;
   const update = () => {
@@ -65,4 +65,4 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   window.addEventListener("scroll", update, { passive: true });
   update();
-})();
+});
